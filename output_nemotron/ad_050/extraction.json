@@ -1,0 +1,27 @@
+{
+    "brand": {
+        "name": "Covalent",
+        "logo_description": "A stylized 'C' logo with teal and pink dots next to the text 'Covalent'"
+    },
+    "headline": "Build your own crypto price feed alert app.",
+    "visual_elements": {
+        "dashboard_graphic": "An image of a digital interface displaying bar charts, line graphs, and list items with blue dots, topped with a pink notification bell icon."
+    },
+    "call_to_action": {
+        "button_text": "Learn More",
+        "button_color": "Pink"
+    },
+    "pricing": null,
+    "offers": null,
+    "contact_information": null,
+    "features": [
+        "crypto price feed",
+        "alert app"
+    ],
+    "missing_information": [
+        "Pricing details",
+        "Specific offers or discounts",
+        "Contact details (email, phone, address)",
+        "Website URL"
+    ]
+}

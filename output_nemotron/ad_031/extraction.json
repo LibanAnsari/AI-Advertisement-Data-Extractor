@@ -1,0 +1,31 @@
+{
+    "brand": "U.S. News",
+    "headline": "INTRODUCING U.S. NEWS GAMES",
+    "subheadline": "Try your favorite games for free.",
+    "featured_games": [
+        {
+            "name": "FAMILY FEUD",
+            "visual_description": "Blue game board graphic with number 100 visible"
+        },
+        {
+            "name": "The Daily SUDOKU",
+            "visual_description": "Sudoku grid with numbers 4, 5, 8 visible"
+        },
+        {
+            "name": "MAHJONG",
+            "visual_description": "Green tile background with Mahjong tiles and Chinese characters"
+        }
+    ],
+    "call_to_action": {
+        "text": "Play Now",
+        "button_color": "Red"
+    },
+    "pricing": "free",
+    "contact_information": null,
+    "missing_information": [
+        "Website URL",
+        "App store links",
+        "Specific terms and conditions",
+        "Offer expiration date"
+    ]
+}

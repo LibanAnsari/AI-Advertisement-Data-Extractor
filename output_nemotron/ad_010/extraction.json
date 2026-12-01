@@ -1,0 +1,34 @@
+{
+    "advertisement_type": "Public Service Announcement (PSA)",
+    "headline": "Make the forest part of your story.",
+    "visual_description": "A photograph of a dirt path winding through a tall, dense forest with green ferns on the sides. Colorful illustrated flowers and leaves are overlaid in the bottom left corner.",
+    "branding": {
+        ", ": "Discover the Forest",
+        "website_text": "DISCOVER the FOREST.org",
+        "organizations": [
+            {
+                "name": "Ad Council",
+                "logo_text": "ad COUNCIL"
+            },
+            {
+                "name": "US Forest Service",
+                "logo_description": "Shield logo with tree symbol (USDA Forest Service)"
+            }
+        ]
+    },
+    "call_to_action": "Visit discovertheforest.org",
+    "pricing": null,
+    "offers": null,
+    "features_specifications": null,
+    "contact_information": {
+        "website": "discovertheforest.org"
+    },
+    "missing_information": [
+        "Phone number",
+        "Physical address",
+        "Specific location",
+        "Pricing",
+        "Promotional offers",
+        "Event dates"
+    ]
+}

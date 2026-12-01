@@ -1,0 +1,35 @@
+{
+    "brand": {
+        "name": "United Way",
+        "logo_text": "United Way"
+    },
+    "advertising_message": {
+        "headline": "ADVANCE EQUITY IN YOUR COMMUNITY"
+    },
+    "products_services": {
+        "description": "Not explicitly stated"
+    },
+    "pricing": {
+        "details": "Not specified"
+    },
+    "offers": {
+        "details": "Not specified"
+    },
+    "features_specifications": {
+        "details": "Not specified"
+    },
+    "contact_information": {
+        "details": "Not specified"
+    },
+    "visual_elements": {
+        "people": "Four individuals sitting side-by-side smiling",
+        "background": "Plain light background"
+    },
+    "missing_or_uncertain_information": [
+        "Specific products or services",
+        "Pricing",
+        "Specific offers",
+        "Features or specifications",
+        "Contact details (phone, email, website, address)"
+    ]
+}

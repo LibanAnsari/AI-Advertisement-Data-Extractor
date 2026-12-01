@@ -1,0 +1,32 @@
+{
+    "advertisement": {
+        "brand": {
+            "name": "Panoptica",
+            "tagline": "The Cisco Secure Application Cloud"
+        },
+        "headline": "Kubernetes security for your cloud-native apps",
+        "visual_elements": {
+            "description": "Illustration of a cloud with a shield and server racks inside",
+            "position": "right side"
+        },
+        "key_messages": [
+            "Reduce risks.",
+            "Improve visibility.",
+            "Streamline collaboration."
+        ],
+        "call_to_action": {
+            "text": "Get Started",
+            "button_style": "Dark blue rectangle"
+        },
+        "pricing": null,
+        "offers": null,
+        "contact_information": null,
+        "specifications": null,
+        "missing_or_uncertain_information": [
+            "Pricing details",
+            "Specific product features",
+            "Contact email or phone number",
+            "Website URL"
+        ]
+    }
+}

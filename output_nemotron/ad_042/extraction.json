@@ -1,0 +1,25 @@
+{
+    "brand": "State Farm",
+    "logo": {
+        "text": "State Farm®",
+        "symbol_description": "Three overlapping ovals"
+    },
+    "headline": "Like a good neighbor, State Farm is there.®",
+    "advertising_message": "Like a good neighbor, State Farm is there.®",
+    "products_or_services": null,
+    "pricing": null,
+    "offers": null,
+    "features_or_specifications": null,
+    "contact_information": null,
+    "visual_design": {
+        "background_color": "Red",
+        "text_color": "White"
+    },
+    "missing_information": [
+        "Specific products or services",
+        "Pricing",
+        "Promotional offers",
+        "Contact details (phone, address, website)",
+        "Agent location"
+    ]
+}

@@ -1,0 +1,29 @@
+{
+    "brand": "AUDIRVANA",
+    "product_name": "PURE PLAYER",
+    "headline": "PURE PLAYER",
+    "subheadline": "Discover Audirvāna's new features.",
+    "call_to_action": {
+        "button_text": "Free Trial",
+        "button_icon": "Audirvāna logo inside circle"
+    },
+    "supported_platforms_icons": [
+        "macOS",
+        "Windows"
+    ],
+    "visual_elements": {
+        "main_image": "Laptop displaying a music library interface with a grid of album covers",
+        "background": "Black with textured dark surface at bottom"
+    },
+    "pricing_information": null,
+    "offers": "Free Trial",
+    "contact_information": null,
+    "features_specifications": null,
+    "missing_information": [
+        "Specific pricing details",
+        "Detailed feature list",
+        "Technical specifications",
+        "Contact details",
+        "Website URL"
+    ]
+}

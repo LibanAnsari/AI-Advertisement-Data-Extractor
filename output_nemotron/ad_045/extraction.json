@@ -1,0 +1,40 @@
+{
+    "brand": {
+        "name": "STAND UP TO CANCER",
+        "abbreviation": "SU2C",
+        "logo_text": "STAND UP TO CANCER"
+    },
+    "advertising_message": {
+        "headline": "FOR ONE NIGHT WE STAND TOGETHER",
+        "subheadline": "CELEBRATING PROGRESS & INNOVATION"
+    },
+    "event_details": {
+        "date": "SATURDAY 8/19",
+        "time": "8 ET/7 CENTRAL",
+        "broadcast_networks": [
+            "abc",
+            "CBS",
+            "FOX",
+            "NBC"
+        ]
+    },
+    "visual_elements": {
+        "description": "Circular collage of diverse individuals wearing black t-shirts with 'STAND UP TO CANCER' or 'SU2C' logos. One individual holds a sign reading 'STAND UP TO CANCER'.",
+        "shirt_text_visible": [
+            "STAND UP TO CANCER",
+            "SU2C"
+        ]
+    },
+    "call_to_action": {
+        "button_text": "LEARN MORE",
+        "button_color": "Orange"
+    },
+    "pricing_offers": {
+        "status": "None visible",
+        "note": "No pricing or product offers listed; appears to be a broadcast event promotion."
+    },
+    "contact_information": {
+        "status": "Missing",
+        "note": "No phone number, email, address, or website URL is explicitly visible in the image."
+    }
+}

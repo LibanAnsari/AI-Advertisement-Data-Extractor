@@ -1,0 +1,30 @@
+{
+    "advertisement_header": "America's Weather Team™",
+    "central_logo": {
+        "text": "FOX WEATHER",
+        "description": "The word FOX is in large blue letters on a white background. The word WEATHER is in white letters on an orange background below it. The logo is enclosed in a rounded rectangle with a blue border."
+    },
+    "visual_elements": {
+        "background": "Blue sky with white clouds and a bright sunburst glow at the bottom center.",
+        "people": [
+            {
+                "position": "Left side of the logo",
+                "description": "A smiling man with short brown hair and a light beard.",
+                "attire": "Grey suit jacket, white collared shirt, and a blue and white diagonally striped tie."
+            },
+            {
+                "position": "Right side of the logo",
+                "description": "A smiling woman with long dark brown hair.",
+                "attire": "A bright blue top or dress."
+            }
+        ]
+    },
+    "call_to_action": {
+        "element": "Button at the bottom center",
+        "text": "WATCH NOW",
+        "style": "White text on a red/orange rounded rectangular background."
+    },
+    "contact_information": "Not visible in the image.",
+    "pricing_or_offers": "Not visible in the image.",
+    "product_or_service": "Weather forecasting service or segment associated with FOX."
+}

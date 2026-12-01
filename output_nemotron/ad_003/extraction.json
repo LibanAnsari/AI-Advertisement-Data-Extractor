@@ -1,0 +1,33 @@
+{
+    "brand": "HERO WARS",
+    "headline": "CAN YOU WIN?",
+    "call_to_action": "TRY",
+    "visible_text_elements": [
+        "HERO WARS",
+        "CAN YOU WIN?",
+        "3",
+        "5",
+        "1",
+        "4",
+        "2",
+        "209",
+        "211",
+        "254",
+        "307",
+        "1555",
+        "1655",
+        "TRY"
+    ],
+    "gameplay_scene_description": "A vertical slice of a mobile game level showing a stone dungeon environment. At the top, a hero character stands on a platform labeled '3'. Below are enemy units labeled '5', '1', '4', and '2'. Further down, red numerical values '209', '211', '254', and '307' appear over blue creatures. At the bottom, a chained female character is centered, flanked by red numbers '1555' and '1655' and groups of small enemies.",
+    "contact_information": null,
+    "pricing": null,
+    "offers": null,
+    "features": null,
+    "specifications": null,
+    "missing_information": [
+        "Pricing details",
+        "Contact information",
+        "Specific product features or specifications",
+        "Specific offers or discounts"
+    ]
+}

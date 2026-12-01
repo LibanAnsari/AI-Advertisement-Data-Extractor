@@ -1,0 +1,27 @@
+{
+    "brand": "NHL",
+    "team": "Edmonton Oilers",
+    "products": [
+        {
+            "item": "T-shirt",
+            "color": "Blue",
+            "style": "V-neck",
+            "logo_text": "OILERS"
+        },
+        {
+            "item": "Hoodie",
+            "color": "Dark Grey",
+            "style": "Pullover Hoodie",
+            "logo_text": "OILERS"
+        }
+    ],
+    "advertising_message": "SHOP NOW >",
+    "website": "NHLSHOP.COM",
+    "partner": "Fanatics",
+    "footer_text": "A Fanatics Experience",
+    "pricing": null,
+    "offers": null,
+    "contact_information": {
+        "website": "NHLSHOP.COM"
+    }
+}

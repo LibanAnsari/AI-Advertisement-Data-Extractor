@@ -1,0 +1,51 @@
+{
+    "brand": "ZOLUCKY",
+    "promotion": {
+        "discount": "UP TO 50% OFF",
+        "call_to_action": "Shop Now"
+    },
+    "products": [
+        {
+            "position": "left",
+            "item_type": "top",
+            "color": "navy blue",
+            "style": "long-sleeved cold-shoulder",
+            "features": [
+                "cutouts at shoulders",
+                "V-neckline"
+            ],
+            "accessories_visible": [
+                "long dangling earrings",
+                "belt with large metallic buckle"
+            ]
+        },
+        {
+            "position": "right",
+            "item_type": "t-shirt",
+            "color": "white",
+            "style": "oversized",
+            "features": [
+                "playing card graphic print",
+                "Queen of Spades imagery",
+                "King of Hearts imagery",
+                "text 'QUEEN' at top and bottom of graphic",
+                "vertical text 'BLACK QUEEN' on sleeves"
+            ],
+            "accessories_visible": [
+                "black handbag",
+                "gold watch or bracelet"
+            ]
+        }
+    ],
+    "contact_information": null,
+    "pricing_details": null,
+    "missing_information": [
+        "Specific product prices",
+        "Size availability",
+        "Material composition",
+        "Website URL",
+        "Physical store location",
+        "Phone number",
+        "Email address"
+    ]
+}

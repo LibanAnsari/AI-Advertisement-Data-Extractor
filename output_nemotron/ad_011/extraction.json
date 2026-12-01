@@ -1,0 +1,38 @@
+{
+    "brand": {
+        "name": "THE HOME DEPOT",
+        "logo_visible": true,
+        "logo_position": "bottom right"
+    },
+    "advertisement_content": {
+        "headline": "GET UP TO 30% OFF SELECT APPLIANCES",
+        "call_to_action": {
+            "button_text": "Shop Now",
+            "button_background_color": "dark grey",
+            "button_text_color": "white"
+        },
+        "visual_elements": {
+            "top_left": "Side-by-side washer and dryer set",
+            "top_right": "French door refrigerator",
+            "background_pattern": "Teal geometric pattern",
+            "bottom_section_color": "Orange"
+        }
+    },
+    "offer_details": {
+        "discount_amount": "UP TO 30% OFF",
+        "applicability": "SELECT APPLIANCES"
+    },
+    "contact_information": {
+        "phone_number": null,
+        "email_address": null,
+        "website_url": null,
+        "physical_address": null
+    },
+    "missing_or_uncertain_information": [
+        "Specific appliance models or brands",
+        "Exact pricing for individual items",
+        "Sale start and end dates",
+        "Participating store locations",
+        "Terms and conditions exclusions"
+    ]
+}

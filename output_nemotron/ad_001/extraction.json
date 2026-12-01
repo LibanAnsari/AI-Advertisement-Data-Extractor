@@ -1,0 +1,33 @@
+{
+    "brand": "rbh",
+    "product_line": "SI Series",
+    "visual_elements": [
+        {
+            "position": "left",
+            "description": "Tall black floor-standing speaker with two visible silver drivers."
+        },
+        {
+            "position": "right",
+            "description": "Tall thin black in-wall speaker with three visible silver drivers stacked vertically."
+        }
+    ],
+    "advertising_copy": [
+        "Signature Quality",
+        "Discrete In-Wall solution",
+        "Full Range of options to customize your theater experience."
+    ],
+    "features_mentioned": [
+        "Discrete In-Wall solution",
+        "Full Range of options to customize your theater experience."
+    ],
+    "pricing": null,
+    "offers": null,
+    "contact_information": null,
+    "missing_information": [
+        "Specific model numbers",
+        "Technical specifications (wattage, impedance, frequency response)",
+        "Pricing",
+        "Retailer or manufacturer contact details",
+        "Website URL"
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "headline": "Find Foreclosures, Short Sales, Auctions and Bank-Owned homes up to 50% below market value!",
+    "property_types_advertised": [
+        "Foreclosures",
+        "Short Sales",
+        "Auctions",
+        "Bank-Owned homes"
+    ],
+    "discount_claim": "up to 50% below market value!",
+    "visual_elements": {
+        "description": "Three stock images of residential homes displayed vertically.",
+        "house_1": "Two-story home with beige siding, dark shingled roof, and two garage doors.",
+        "house_2": "Two-story home with blue siding, dark shingled roof, and two garage doors.",
+        "house_3": "Single-story ranch-style home with white siding and grey roof.",
+        "image_disclaimer": "Note: Stock Image"
+    },
+    "registration_message": "Register to get access to the best deals in your neighborhood!",
+    "call_to_action_button": "START 30-DAY TRIAL TODAY!",
+    "trial_offer": "30-DAY TRIAL",
+    "contact_information": {
+        "status": "Missing",
+        "details": "No phone number, email, physical address, or website URL is visible."
+    },
+    "brand_information": {
+        "status": "Missing",
+        "details": "The specific brand or company name is not visible in the advertisement."
+    }
+}

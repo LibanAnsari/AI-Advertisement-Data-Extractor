@@ -1,0 +1,33 @@
+{
+    "advertisement_headline": "Now Offering OB/GYN Care in Carson Valley",
+    "brand_information": {
+        "primary_brand": "Barton Obstetrics & Gynecology",
+        "accreditation_logo": "Blue Distinction Center for Maternity"
+    },
+    "service_details": {
+        "service_type": "OB/GYN Care",
+        "location": "Carson Valley",
+        "availability_status": "Now Offering"
+    },
+    "visual_elements": {
+        "scene_description": "A medical setting showing a female healthcare provider in blue scrubs smiling and interacting with a pregnant patient lying in a hospital bed. The provider is holding a tablet or clipboard. Medical monitoring equipment is visible in the background."
+    },
+    "contact_information": {
+        "phone_number": null,
+        "address": null,
+        "website": null,
+        "business_hours": null
+    },
+    "pricing_and_offers": {
+        "pricing_details": null,
+        "special_offers": null
+    },
+    "missing_or_uncertain_information": [
+        "Specific street address for the Carson Valley location",
+        "Phone number",
+        "Website URL",
+        "Operating hours",
+        "Specific list of procedures or treatments offered",
+        "Insurance acceptance details"
+    ]
+}

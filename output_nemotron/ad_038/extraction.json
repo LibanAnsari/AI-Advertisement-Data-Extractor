@@ -1,0 +1,25 @@
+{
+    "advertisement": {
+        "headline": "One Night One Diamond",
+        "subheadline": "An Evening of Fine Dining, Dancing to \"Atlas\" & Diamonds!",
+        "purpose": "Proceeds will purchase BioFire modules & support the Hologic Breast PACS System",
+        "date": "Saturday, March 25",
+        "organizer": "Samaritan",
+        "call_to_action": "TICKETS ON SALE NOW!",
+        "visual_elements": {
+            "background": "Blue gradient",
+            "graphics": [
+                "Silver filigree corner designs",
+                "Diamond ring image"
+            ],
+            "text_style": "White and silver script fonts"
+        },
+        "missing_information": {
+            "pricing": "Not visible",
+            "location": "Not visible",
+            "time": "Not visible",
+            "contact_details": "Not visible",
+            "website": "Not visible"
+        }
+    }
+}

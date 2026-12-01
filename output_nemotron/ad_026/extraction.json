@@ -1,0 +1,20 @@
+{
+    "headline": "You deserve it.",
+    "brand": "AVENUE COFFEE",
+    "product": {
+        "item": "Mug",
+        "color": "Yellow",
+        "text_on_item": "AVENUE COFFEE",
+        "symbol_on_item": "Blue lightning bolt"
+    },
+    "visual_background": "Roasted coffee beans",
+    "logo": {
+        "position": "Bottom left corner",
+        "text": "AVENUE COFFEE",
+        "icon_description": "Circular logo with a steaming coffee cup icon"
+    },
+    "call_to_action": "Click here to order now",
+    "pricing": "Not visible",
+    "offers": "Not visible",
+    "contact_information": "Not visible"
+}

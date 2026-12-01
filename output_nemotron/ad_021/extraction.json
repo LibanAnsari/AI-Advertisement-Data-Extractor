@@ -1,0 +1,30 @@
+{
+    "advertisement_status": "JUST SOLD",
+    "property_details": {
+        "address": "1806 WARBLER WAY | WHITTINGTON | CHARLOTTESVILLE, VA 22903",
+        "list_price": "$1,165,000",
+        "visual_description": "A large two-story white house with black shutters, a stone foundation, and a large green lawn with a mailbox in the foreground."
+    },
+    "agent_details": {
+        "name": "Robert Russo",
+        "title": "Associate Broker",
+        "company": "NEST REALTY",
+        "slogan": "Let's Talk!",
+        "contact_icons": [
+            "phone icon",
+            "envelope icon"
+        ]
+    },
+    "call_to_action": {
+        "button_text": "LEARN MORE"
+    },
+    "missing_information": [
+        "Number of bedrooms",
+        "Number of bathrooms",
+        "Square footage",
+        "Lot size",
+        "Specific phone number",
+        "Specific email address",
+        "Website URL"
+    ]
+}

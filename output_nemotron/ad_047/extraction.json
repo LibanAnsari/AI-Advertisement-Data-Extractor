@@ -1,0 +1,31 @@
+{
+    "brand": {
+        "name": "Pro-Ject",
+        "full_text": "Pro-Ject AUDIO SYSTEMS"
+    },
+    "visual_description": {
+        "background": "Dark blue textured surface with rippling water-like patterns",
+        "text_color": "White",
+        "logo_elements": [
+            "Stylized 'P' inside a circle",
+            "Text 'ro-Ject'",
+            "Subtext 'AUDIO SYSTEMS'"
+        ]
+    },
+    "products_services": {
+        "category": "AUDIO SYSTEMS",
+        "specific_items": null
+    },
+    "advertising_message": "Brand identity display",
+    "pricing": null,
+    "offers": null,
+    "contact_information": null,
+    "missing_or_uncertain_information": [
+        "Specific product models",
+        "Pricing details",
+        "Promotional offers",
+        "Contact details (phone, email, address)",
+        "Website URL",
+        "Physical location"
+    ]
+}

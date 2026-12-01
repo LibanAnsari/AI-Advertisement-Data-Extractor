@@ -1,0 +1,30 @@
+{
+    "brand": {
+        "name": "Holiday Vacations",
+        "logo_text": "HV HOLIDAY VACATIONS"
+    },
+    "headline": "GLACIER, YELLOWSTONE & GRAND TETONS",
+    "destinations": [
+        "GLACIER",
+        "YELLOWSTONE",
+        "GRAND TETONS"
+    ],
+    "promotion": {
+        "call_to_action": "click to SAVE $100 per person",
+        "discount_amount": "$100",
+        "discount_unit": "per person"
+    },
+    "event": {
+        "invitation_text": "Join Tom Williams",
+        "host": "Tom Williams",
+        "dates": "August 17 - 26, 2023"
+    },
+    "visual_elements": {
+        "background_image": "Mountain landscape with waterfall and evergreen trees",
+        "person_image": "Headshot of a smiling man in a dark suit, white shirt, and patterned tie"
+    },
+    "contact_information": {
+        "status": "Missing",
+        "details": "No phone number, email address, or website URL is visible in the image."
+    }
+}

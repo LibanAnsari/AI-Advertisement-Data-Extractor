@@ -1,0 +1,27 @@
+{
+    "brand": "Light in thebox",
+    "advertisement_message": "UP TO 70% OFF",
+    "call_to_action": "SHOP NOW >",
+    "featured_outfit": {
+        "color": "Black",
+        "top": {
+            "style": "Loose-fitting, batwing sleeves, keyhole cutout at neckline, asymmetrical layered hem"
+        },
+        "bottoms": {
+            "style": "Wide-leg trousers"
+        }
+    },
+    "accessories_visible": [
+        "Black clutch",
+        "Strappy open-toed sandals",
+        "Bracelet"
+    ],
+    "model_description": "Woman with blonde hair",
+    "pricing_details": "Specific prices not visible; only discount percentage advertised.",
+    "contact_information": "Not explicitly provided (only 'SHOP NOW' button visible)",
+    "uncertain_information": [
+        "Fabric composition",
+        "Available sizes",
+        "Specific product SKU"
+    ]
+}

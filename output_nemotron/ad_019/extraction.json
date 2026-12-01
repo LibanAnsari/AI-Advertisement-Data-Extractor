@@ -1,0 +1,22 @@
+{
+    "advertisement": {
+        "brands": [
+            "CROWDSTRIKE",
+            "aws"
+        ],
+        "headline": "How secure is your cloud?",
+        "body_text": "Find out and receive a $1,000 AWS credit",
+        "call_to_action": "Get a Free Health Check",
+        "offer_details": {
+            "incentive": "$1,000 AWS credit",
+            "service": "Free Health Check"
+        },
+        "contact_information": null,
+        "missing_or_uncertain_information": [
+            "Website URL or landing page link",
+            "Terms and conditions for the AWS credit",
+            "Specific details of what the 'Health Check' includes",
+            "Phone number or email address"
+        ]
+    }
+}

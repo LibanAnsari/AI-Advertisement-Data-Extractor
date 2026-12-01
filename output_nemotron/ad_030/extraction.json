@@ -1,0 +1,25 @@
+{
+    "advertisement": {
+        "main_headline": "Insights and analysis on the technology that is reshaping health care",
+        "promotional_content": {
+            "intro_text": "Check out the all-new feature series,",
+            "series_title": "Collaborative Care: Technology's Evolving Role in Cardiometabolic Health"
+        },
+        "call_to_action": {
+            "button_text": "Learn More",
+            "button_style": "orange rounded rectangle"
+        },
+        "branding": {
+            "bottom_left_logo": "ENDOCRINOLOGY NETWORK",
+            "bottom_right_logo": "Practical Cardiology™"
+        },
+        "visual_description": "Blue background featuring a medical professional's hands holding a device and a stethoscope earpiece visible on the right side.",
+        "missing_information": {
+            "pricing": "Not visible",
+            "offers": "Not visible",
+            "contact_information": "Not visible",
+            "website_url": "Not visible",
+            "specifications": "Not visible"
+        }
+    }
+}

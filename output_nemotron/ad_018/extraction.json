@@ -1,0 +1,44 @@
+{
+    "advertisement": {
+        "headline": "Make RV trip planning easy.",
+        "call_to_action": {
+            "button_text": "TRY IT",
+            "button_style": "black rounded rectangle with white text"
+        },
+        "brand": {
+            "name": "RVTRIP WIZARD",
+            "logo_text_primary": "RVTRIP",
+            "logo_text_secondary": "WIZARD",
+            "logo_description": "Circular icon with a red RV on a road against a mountain background"
+        },
+        "value_proposition": "Simplifies RV trip planning",
+        "visual_layout": {
+            "top_section": {
+                "background_color": "green",
+                "text_color": "white"
+            },
+            "bottom_section": {
+                "background_color": "teal",
+                "logo_colors": [
+                    "red",
+                    "white",
+                    "grey"
+                ]
+            }
+        },
+        "pricing": null,
+        "offers": null,
+        "features": null,
+        "specifications": null,
+        "contact_information": null,
+        "missing_information": [
+            "Website URL",
+            "Phone number",
+            "Email address",
+            "Physical address",
+            "Pricing details",
+            "Specific features list",
+            "Technical specifications"
+        ]
+    }
+}

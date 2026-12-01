@@ -1,0 +1,33 @@
+{
+    "brand": "Naval Institute",
+    "campaign_title": "ENLISTED PRIZE ESSAY CONTEST",
+    "intro_text": "ENTER THE NAVAL INSTITUTE'S",
+    "sponsor": "USAA",
+    "deadline": {
+        "label": "DEADLINE:",
+        "date": "31 MARCH 2023"
+    },
+    "call_to_action": {
+        "button_text": "MORE DETAILS HERE"
+    },
+    "visual_content": {
+        "subjects": "Two men wearing blue hard hats and orange life jackets/vests",
+        "foreground_subject_details": "Man with mustache looking at camera, wearing a blue hard hat and orange life jacket with a circular logo on the sleeve",
+        "background_subject_details": "Man looking slightly off-camera, wearing a blue hard hat and orange life jacket"
+    },
+    "logos": {
+        "sleeve_logo": "Circular logo on the left sleeve of the foreground subject, text appears to read 'UNITED STATES NAVAL INSTITUTE'"
+    },
+    "pricing": null,
+    "offers": null,
+    "contact_information": null,
+    "missing_information": [
+        "Essay topic",
+        "Prize details",
+        "Eligibility criteria",
+        "Submission method",
+        "Phone number",
+        "Email address",
+        "Website URL"
+    ]
+}

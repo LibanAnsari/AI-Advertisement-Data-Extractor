@@ -1,0 +1,24 @@
+# Dataset
+datasets
+huggingface_hub
+
+# Image processing
+Pillow
+
+# Data handling
+pandas
+
+# LLM integration
+langchain
+langchain-openai
+langchain-ollama
+
+# Environment variables
+python-dotenv
+
+# Notebook
+jupyter
+ipykernel
+
+# UI
+streamlit

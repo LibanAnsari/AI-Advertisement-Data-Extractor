@@ -1,0 +1,24 @@
+{
+    "advertisement": {
+        "brand": "LEGO",
+        "product_name": "2K DRIVE",
+        "full_title": "LEGO 2K DRIVE",
+        "visual_description": "A LEGO race car speeding towards the viewer on a blurred city track with motion lines, debris, and another vehicle in the background.",
+        "call_to_action": "AVAILABLE NOW",
+        "platform": "Nintendo Switch",
+        "platform_logo_text": "NINTENDO SWITCH",
+        "legal_text": "©2023 Take-Two Interactive Software, Inc. © 2023 The LEGO GROUP. Nintendo Switch is a trademark of Nintendo. All rights reserved.",
+        "pricing": null,
+        "offers": null,
+        "features": null,
+        "specifications": null,
+        "contact_information": null,
+        "missing_information": [
+            "Pricing details",
+            "Specific game features",
+            "Technical specifications",
+            "Contact information",
+            "Exact release date"
+        ]
+    }
+}

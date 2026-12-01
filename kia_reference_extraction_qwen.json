@@ -1,0 +1,64 @@
+{
+    "product": {
+        "name": "Kia Sorento",
+        "slogan": "Superior tech and elegance, beyond the class."
+    },
+    "brand": {
+        "name": "Kia",
+        "slogan": "Movement that inspires"
+    },
+    "pricing": {
+        "introductory_price": "₹27,99,000"
+    },
+    "promotional_message": "Some journeys are best enjoyed together. The globally loved Kia Sorento brings together a world of space, luxury, safety, and comfort, with three thoughtfully designed rows. With sophisticated interiors, intelligent technology, and advanced safety, it is tuned to deliver superior drives on highways and in cities. Because the journey should feel as amazing as the destination.",
+    "features": {
+        "first_in_segment": [
+            "Intelligence by 85 (Real-time Generative AI)",
+            "Advanced Digital IRVM",
+            "Remote Smart Parking Assist (RSPA)",
+            "Digital Key 2.0",
+            "Dial-type Shift-by-Wire Selector",
+            "Best-in-Segment Length (4,815 mm) & Width (1,900 mm)"
+        ],
+        "best_in_segment": [
+            "Kia AI Assistant (Real-time Generative AI)",
+            "Hybrid & Diesel Powertrains",
+            "All-Wheel Drive with Terrain Modes",
+            "6 & 7-Seater Options",
+            "ADAS Level 2+ with 30 Features & 10 Airbags"
+        ],
+        "other_specifications": [
+            "Assured Buyback - 70% Residual Value in 3 Years | ARAI Certified Hybrid Mileage 19.6 km/l"
+        ]
+    },
+    "service": {
+        "kia_service": [
+            "Kia Care Network",
+            "Kia Genuine Spare Parts",
+            "3 Years Unlimited km Warranty (Extendable up to 5 Years)",
+            "24x7 Nationwide Roadside Assistance (My Convenience Plus)",
+            "Smart Services 360° Digital Experience",
+            "Warranty on High Voltage Battery (on Hybrid) 8 Years | 1,60,000 km"
+        ]
+    },
+    "contact_information": {
+        "book_now": "Call 1800 108 5005",
+        "website": "Visit www.kia.com",
+        "social_media": "Look for 'Kia India' (with Facebook, Instagram, Twitter icons)",
+        "dealerships": [
+            {
+                "name": "Allied Kia",
+                "location": "Bhuvana, Udaipur",
+                "phone": "9289305692"
+            },
+            {
+                "name": "West Coast Kia",
+                "location": "Udaipur",
+                "phone": "9351229009"
+            }
+        ]
+    },
+    "additional_elements": {
+        "qr_code": "Scan to book your Sorento"
+    }
+}

@@ -1,0 +1,28 @@
+{
+    "brand": "mumsnet voices",
+    "headline": "Love to share your opinion?",
+    "body_text": "Get rewarded with free products and prize draws when you join our panel",
+    "call_to_action": {
+        "button_text": "Register",
+        "button_color": "blue"
+    },
+    "incentives": [
+        "free products",
+        "prize draws"
+    ],
+    "requirement": "join our panel",
+    "visual_elements": [
+        "illustration of five diverse women"
+    ],
+    "contact_information": null,
+    "pricing": null,
+    "specifications": null,
+    "missing_or_uncertain_info": [
+        "explicit website URL",
+        "email address",
+        "phone number",
+        "physical address",
+        "specific product details",
+        "prize draw details"
+    ]
+}

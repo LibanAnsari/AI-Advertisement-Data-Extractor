@@ -1,0 +1,31 @@
+{
+    "advertisement": {
+        "headline": "NEW! 10- & 20-GALLON GROW BAGS",
+        "subheadline": "PERFECT FOR OUTDOORS",
+        "call_to_action": {
+            "button_text": "GET MORE INFO"
+        },
+        "products": [
+            {
+                "brand_label": "bio36",
+                "size_indicated_on_bag": "20 Gallons"
+            },
+            {
+                "brand_label": "bio365",
+                "size_indicated_on_bag": "10 Gallons"
+            }
+        ],
+        "promotion": {
+            "instruction": "Use Priority Access Code",
+            "code": "OUTMXY"
+        },
+        "contact_information": {
+            "website": "bio365.com/outdoors"
+        },
+        "visual_elements": [
+            "Two white grow bags filled with dark growing medium",
+            "Larger bag positioned behind smaller bag",
+            "Green text branding on bags"
+        ]
+    }
+}

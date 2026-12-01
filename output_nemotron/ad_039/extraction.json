@@ -1,0 +1,27 @@
+{
+    "advertisement": {
+        "headline": "Transforming Trauma and Navigating Overwhelm",
+        "subheadline": "With author Laura van Dernoot Lipsky",
+        "speaker": {
+            "name": "Laura van Dernoot Lipsky",
+            "role": "author",
+            "visual": "Circular black and white portrait of a smiling woman with dark curly hair"
+        },
+        "event_details": {
+            "status": "FREE EVENT",
+            "date": "MAY 4",
+            "organizer_brand": "ParentEd Talks"
+        },
+        "call_to_action": {
+            "button_text": "SIGN UP >"
+        },
+        "pricing": "Free",
+        "contact_information": null,
+        "missing_information": [
+            "Event time",
+            "Event location (virtual or physical)",
+            "Registration link or URL",
+            "Organizer contact details"
+        ]
+    }
+}

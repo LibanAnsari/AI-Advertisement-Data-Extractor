@@ -1,0 +1,24 @@
+{
+    "advertisement": {
+        "brand": "BCM",
+        "headline": "GUNFIGHTERS",
+        "subheadline": "SOME COMPANIES HAVE SHOOTING TEAMS",
+        "call_to_action": "LEARN MORE »",
+        "visual_description": "A man wearing safety glasses and holding a black rifle. He has tattoos on his left arm. A yellow graphic element is visible behind him.",
+        "products_visible": [
+            "Black rifle"
+        ],
+        "pricing": null,
+        "offers": null,
+        "features_specifications": null,
+        "contact_information": null,
+        "missing_information": [
+            "Website URL",
+            "Phone number",
+            "Physical address",
+            "Specific product model",
+            "Pricing details",
+            "Specific features or specifications"
+        ]
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "brand": "mortgage.net",
+    "headline": "Today's Refinance Rate",
+    "rate_details": {
+        "value": "1.997%",
+        "type": "APR",
+        "term": "15-YEAR FIXED TERM"
+    },
+    "call_to_action": {
+        "button_text": "Calculate Payment"
+    },
+    "fine_print": "*Terms & conditions apply.",
+    "regulatory_info": {
+        "nmls_id": "1912050",
+        "nmls_website": "nmlsconsumeraccess.org",
+        "full_text": "NMLS # 1912050 (nmlsconsumeraccess.org)."
+    },
+    "image_id": "JB94"
+}

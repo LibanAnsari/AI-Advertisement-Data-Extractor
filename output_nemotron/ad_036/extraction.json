@@ -1,0 +1,37 @@
+{
+    "event": {
+        "name": "MANKATO RIBFEST",
+        "dates": "AUGUST 3-6",
+        "established": "EST. 1990",
+        "delivered_by": "VOLK"
+    },
+    "schedule": [
+        {
+            "day": "THURSDAY",
+            "act": "HAIRBALL"
+        },
+        {
+            "day": "FRIDAY",
+            "act": "FLO RIDA"
+        },
+        {
+            "day": "SATURDAY",
+            "act": "GARY LEVOX of RASCAL FLATTS"
+        },
+        {
+            "day": "SUNDAY",
+            "act": "CHRIS HAWKEY BAND"
+        }
+    ],
+    "visual_elements": [
+        "Five male performers standing in a row",
+        "Festival logo with guitar and flame graphic"
+    ],
+    "missing_information": [
+        "Pricing",
+        "Ticket purchase links",
+        "Venue address",
+        "Contact information",
+        "Specific performance times"
+    ]
+}

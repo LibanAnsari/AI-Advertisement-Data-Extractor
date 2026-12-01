@@ -1,0 +1,79 @@
+{
+    "advertisement": {
+        "brand": "Kia",
+        "model": "Sorento",
+        "headline": "Kia Sorento",
+        "subheadline": "Superior tech and elegance, beyond the class.",
+        "brand_tagline": "Movement that inspires",
+        "pricing": {
+            "introductory_price": "₹ 27 99 000*",
+            "price_label": "Introductory price starts at"
+        },
+        "product_description": "Some journeys are best enjoyed together. The globally loved Kia Sorento brings together a world of space, luxury, safety, and comfort, with three thoughtfully designed rows. With sophisticated interiors, intelligent technology, and advanced safety, it is tuned to deliver superior drives on highways and in cities. Because the journey should feel as amazing as the destination.",
+        "feature_categories": {
+            "first_in_segment": {
+                "label": "FIRST-IN-SEGMENT A leap beyond.",
+                "items": [
+                    "Intelligence by Kia AI Powered by Kia AI Assistant (Real-time Generative AI)"
+                ]
+            },
+            "best_in_segment": {
+                "label": "BEST-IN-SEGMENT A new benchmark",
+                "items": [
+                    "Best-in-Segment Length (4 815 mm) & Width (1 900 mm)"
+                ]
+            },
+            "additional_features": [
+                "Advanced Digital IRVM",
+                "Remote Smart Parking Assist (RSPA)",
+                "Digital Key 2.0",
+                "Dial-type Shift-by-Wire Selector",
+                "Kia AI Assistant Generative AI",
+                "Hybrid & All-Wheel Powertrains",
+                "All-Wheel Drive with Terrain Modes",
+                "6 6 7-Seater Options",
+                "ADAS Level 2 with 19 Functions with 10 Airbags"
+            ],
+            "bottom_strip_offer": "Assured Buyback - 70% Residual Value in 3 Years | ARAI Certified Hybrid Mileage 19.6 km/l"
+        },
+        "service_benefits": {
+            "section_title": "Kia Service Connected Services. Seamless Experience.",
+            "items": [
+                "Kia Care Network",
+                "Kia Genuine Spare Parts",
+                "3 Years Unlimited km Warranty Extendable up to 5 Years*",
+                "24x7 Nationwide Roadside Assistance* My Convenience Plus",
+                "Smart Services 360° Digital Experience",
+                "Warranty on High Voltage Battery (on Hybrid) 8 Years/ 1 60 000 km"
+            ]
+        },
+        "contact_information": {
+            "customer_care_number": "1800 108 5005",
+            "website": "www.kia.com",
+            "qr_code_label": "Scan No to Know about Sorento"
+        },
+        "dealerships": [
+            {
+                "name": "Allied Kia",
+                "location": "Bhawana, Udaipur",
+                "tel": "9289303692"
+            },
+            {
+                "name": "West Coast Kia",
+                "location": "Udaipur",
+                "tel": "9351229009"
+            }
+        ],
+        "social_media": {
+            "platforms": [
+                "Kia India",
+                "f",
+                "in",
+                "Y",
+                "%"
+            ],
+            "handle": "Look for 'Kia India@'"
+        },
+        "disclaimer_footer": "*T&C Apply*. For detailed T&C, please visit www.kia.com. Introductory ex-showroom price of base variant Kia Sorento starts at ₹ 27,99,000. Offer valid only in select cities and for a limited period. Features and specifications may vary variant-wise. Kia India reserves the right to change prices, features, and specifications without prior notice. Please contact your nearest Kia dealership for latest details."
+    }
+}

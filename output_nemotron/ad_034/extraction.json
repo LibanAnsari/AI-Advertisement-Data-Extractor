@@ -1,0 +1,30 @@
+{
+    "advertisement_summary": {
+        "primary_headline": "Searching for a career?",
+        "banner_text_line_1": "STOP SEARCHING",
+        "banner_text_line_2": "START MATCHING",
+        "supporting_text": "with the right position today.",
+        "call_to_action_button": "FIND YOUR MATCH"
+    },
+    "visual_description": {
+        "subject": "A man in profile view wearing a light blue button-down shirt and a black and white patterned tie, resting his chin on his hand."
+    },
+    "brand_and_contact_details": {
+        "company_name": "Not visible in the image",
+        "logo": "Not visible in the image",
+        "website": "Not visible in the image",
+        "phone_number": "Not visible in the image",
+        "email": "Not visible in the image",
+        "physical_address": "Not visible in the image"
+    },
+    "offers_and_pricing": {
+        "pricing": "Not visible in the image",
+        "discounts": "Not visible in the image",
+        "special_offers": "Not visible in the image"
+    },
+    "missing_information_notes": [
+        "The specific brand or company running the ad is not identified.",
+        "No contact details (website, phone, email) are provided.",
+        "No specific job roles, industries, or salary information is mentioned."
+    ]
+}

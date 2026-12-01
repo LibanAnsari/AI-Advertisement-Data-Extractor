@@ -1,0 +1,34 @@
+{
+    "brand": {
+        "name": "SLENERGY",
+        "logo_text": "SLENERGY"
+    },
+    "headline": "All-in-One",
+    "sub_headline": "Residential Energy Solution",
+    "visual_elements": [
+        {
+            "item": "Solar Panel",
+            "description": "Large black vertical panel"
+        },
+        {
+            "item": "Battery Storage",
+            "description": "White stacked modular unit with multiple slots"
+        },
+        {
+            "item": "Inverter/Controller",
+            "description": "Smaller white rectangular unit with a blue digital display"
+        }
+    ],
+    "background_color": "Lime green",
+    "pricing": null,
+    "offers": null,
+    "contact_information": null,
+    "specifications": null,
+    "missing_information": [
+        "Pricing",
+        "Contact details",
+        "Technical specifications",
+        "Model numbers",
+        "Warranty information"
+    ]
+}

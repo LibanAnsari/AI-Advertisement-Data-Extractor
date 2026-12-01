@@ -1,0 +1,24 @@
+{
+    "brand": "J.MG",
+    "campaign": "Black FRIDAY SALE",
+    "discount_offer": "UP TO 70% OFF",
+    "call_to_action": "SHOP NOW",
+    "visual_elements": {
+        "top_half": "Black background with white and red text",
+        "bottom_half": "Model wearing a black outfit against a light grey background"
+    },
+    "product_showcase": {
+        "jacket": "Black cropped cardigan/jacket with white piping trim and gold buttons",
+        "skirt": "Black tweed mini skirt with front gold buttons and pockets with white trim"
+    },
+    "contact_information": null,
+    "pricing": "Specific prices not listed",
+    "website_url": "Not visible",
+    "missing_information": [
+        "Specific product prices",
+        "Available sizes",
+        "Website URL",
+        "Store locations",
+        "Sale dates"
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "brand": "Bitdefender",
+    "product_name": "Bitdefender TOTAL SECURITY",
+    "visual_elements": {
+        "product_box": {
+            "front_text": [
+                "Bitdefender.",
+                "TOTAL SECURITY"
+            ],
+            "badges": [
+                "AV",
+                "MULTI DEVICE"
+            ],
+            "operating_system_icons": [
+                "Windows",
+                "Android",
+                "macOS",
+                "iOS"
+            ]
+        }
+    },
+    "advertising_message": "Get the special discount!",
+    "call_to_action": {
+        "button_text": "BUY NOW",
+        "button_color": "red"
+    },
+    "pricing_and_offers": {
+        "specific_price": "missing",
+        "offer_text": "special discount"
+    },
+    "contact_information": {
+        "status": "missing"
+    }
+}

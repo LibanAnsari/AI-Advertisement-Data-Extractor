@@ -1,0 +1,30 @@
+{
+    "brand": "SUTHERLAND",
+    "tagline": "SECOND ONLY TO NATURE",
+    "advertising_message": "SECOND ONLY TO NATURE",
+    "visual_elements": {
+        "background": "Desert landscape with mountains and sparse vegetation under a hazy sky.",
+        "foreground": "Outdoor furniture arrangement on a raised wooden platform.",
+        "furniture_description": "Modular sectional sofa with light wood frames and blue cushions, accompanied by a square coffee table."
+    },
+    "products_visible": [
+        "Sectional sofa",
+        "Coffee table"
+    ],
+    "call_to_action": "SHOP NOW",
+    "pricing_information": null,
+    "offers": null,
+    "contact_information": null,
+    "specifications": null,
+    "missing_or_uncertain_information": [
+        "Specific product names or model numbers",
+        "Prices",
+        "Discounts or promotions",
+        "Website URL",
+        "Phone number",
+        "Email address",
+        "Physical store location",
+        "Material specifications",
+        "Dimensions"
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "headline": "PUT IT TO THE TEST",
+    "call_to_action": {
+        "text": "FREE DEMO >",
+        "background_color": "red"
+    },
+    "brand": {
+        "name": "CECIL'S tractors & Truck Repair",
+        "logo_description": "White text inside a wrench graphic"
+    },
+    "visual_description": "A man wearing sunglasses and a blue shirt is driving a red tractor with large tires and a front-mounted mower attachment through tall green grass.",
+    "offer": "FREE DEMO",
+    "pricing": null,
+    "contact_information": null,
+    "missing_information": [
+        "Phone number",
+        "Physical address",
+        "Website URL",
+        "Specific tractor model",
+        "Pricing details"
+    ]
+}

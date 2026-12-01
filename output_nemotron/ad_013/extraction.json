@@ -1,0 +1,34 @@
+{
+    "advertiser": {
+        "name": "slickdeals",
+        "logo_text": "sd slickdeals"
+    },
+    "headline": "Score Big Savings",
+    "subheadline": "Get coupons at your favorite stores",
+    "call_to_action": {
+        "button_text": "GET THE EXTENSION"
+    },
+    "featured_stores": [
+        "Target",
+        "Best Buy",
+        "Macy's",
+        "Walmart",
+        "Adidas"
+    ],
+    "offer_details": {
+        "description": "Get coupons at your favorite stores",
+        "pricing": null,
+        "specific_discounts": null,
+        "expiration_date": null
+    },
+    "contact_information": null,
+    "missing_information": [
+        "Specific pricing",
+        "Coupon codes",
+        "Expiration dates",
+        "Phone number",
+        "Email address",
+        "Physical address",
+        "Website URL"
+    ]
+}

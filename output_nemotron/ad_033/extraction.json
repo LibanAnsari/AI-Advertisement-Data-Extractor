@@ -1,0 +1,46 @@
+{
+    "advertisement_header": {
+        "year": "2023",
+        "organization": "DALLAS COWBOYS"
+    },
+    "main_title": "SPRING BREAK YOUTH CAMPS",
+    "sponsorship": {
+        "presented_by": "invisalign",
+        "logo_visible": true
+    },
+    "logos": [
+        {
+            "description": "Shield logo with star, text 'YOUTH CAMPS', and football graphic",
+            "colors": [
+                "blue",
+                "white",
+                "grey"
+            ]
+        },
+        {
+            "description": "Circular badge with star, script text 'DALLAS COWBOYS Cheerleaders', and pink banner text 'YOUTH CAMPS'",
+            "colors": [
+                "pink",
+                "blue",
+                "white"
+            ]
+        }
+    ],
+    "call_to_action": {
+        "text": "REGISTER NOW",
+        "element": "dark grey button"
+    },
+    "visual_design": {
+        "background": "white textured paper with torn edges",
+        "header_color": "blue",
+        "footer_color": "pink"
+    },
+    "missing_information": {
+        "pricing": "Not visible",
+        "specific_dates": "Not visible (only 'Spring Break' mentioned)",
+        "location": "Not visible",
+        "contact_details": "Not visible",
+        "website_url": "Not visible",
+        "age_requirements": "Not visible"
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "advertisement_analysis": {
+        "visible_text": {
+            "top_left_headline": "Ready to get back to your crew safely?",
+            "bottom_banner_primary_message": "Get up. Get out. Get vaccinated.",
+            "bottom_banner_secondary_text": "Find a vaccination site near you",
+            "call_to_action_button": "Click Here"
+        },
+        "visual_elements": {
+            "setting": "Exterior of a weathered brick building with green graffiti on windows and walls.",
+            "subjects": "A group of young people dressed in casual streetwear.",
+            "key_objects": [
+                "A large black boombox on the pavement"
+            ],
+            "central_action": "A person in a blue t-shirt and dark pants performing a one-handed breakdance freeze/handstand in the center foreground."
+        },
+        "campaign_details": {
+            "brand_or_organization": "Not explicitly visible in the image.",
+            "product_or_service": "Vaccination",
+            "advertising_message": "Encouraging viewers to get vaccinated so they can safely return to their social groups or 'crew'.",
+            "pricing": "Not mentioned.",
+            "offers": "None visible."
+        },
+        "contact_information": {
+            "instruction": "Find a vaccination site near you",
+            "interactive_element": "Click Here",
+            "website_url": "Missing/Not visible",
+            "phone_number": "Missing/Not visible",
+            "physical_address": "Missing/Not visible"
+        },
+        "missing_or_uncertain_information": [
+            "Specific brand or organization name",
+            "Specific type of vaccine",
+            "Destination URL for the 'Click Here' button",
+            "Specific locations of vaccination sites"
+        ]
+    }
+}

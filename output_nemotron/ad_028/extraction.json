@@ -1,0 +1,56 @@
+{
+    "brand": {
+        "name": "THINKMATE",
+        "tagline": "HIGH PERFORMANCE COMPUTING"
+    },
+    "advertising_message": {
+        "headline": "Affordable Servers , Workstations, and The Best System Configurator Online."
+    },
+    "call_to_action": {
+        "button_text": "SHOP NOW >",
+        "button_color": "orange"
+    },
+    "products_services": {
+        "categories": [
+            "Servers",
+            "Workstations",
+            "System Configurator Online"
+        ]
+    },
+    "visual_elements": {
+        "featured_hardware": [
+            {
+                "position": "center",
+                "brand_visible_on_unit": "THINKMATE",
+                "description": "Server tower with perforated front grille"
+            },
+            {
+                "position": "left",
+                "brand_visible_on_unit": "SUPERMICRO",
+                "description": "Server tower partially visible behind center unit"
+            },
+            {
+                "position": "right",
+                "brand_visible_on_unit": null,
+                "description": "Server tower partially visible behind center unit"
+            }
+        ]
+    },
+    "pricing": {
+        "details": "None visible"
+    },
+    "offers": {
+        "details": "None visible"
+    },
+    "contact_information": {
+        "details": "None visible"
+    },
+    "missing_or_uncertain_information": [
+        "Specific product models",
+        "Specific pricing",
+        "Website URL",
+        "Phone number",
+        "Email address",
+        "Physical address"
+    ]
+}

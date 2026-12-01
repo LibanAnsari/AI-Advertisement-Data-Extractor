@@ -1,0 +1,22 @@
+{
+    "brand": "Becker",
+    "product_service": "CPA Exam Review",
+    "headline": "SAVE UP TO",
+    "offer_amount": "$1,500",
+    "offer_condition": "ON BECKER CPA",
+    "urgency_message": "ENDS SOON",
+    "call_to_action": "Save Now",
+    "visual_design": {
+        "background_color": "Yellow",
+        "text_color": "Dark Blue",
+        "decorations": "White and dark blue star/cross shapes"
+    },
+    "contact_information": null,
+    "missing_details": [
+        "Exact end date",
+        "Website URL",
+        "Phone number",
+        "Physical address",
+        "Specific pricing tiers or plan details"
+    ]
+}
